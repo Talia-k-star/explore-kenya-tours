@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Explore Kenya Tours</title>
+
+    <style>
+        body {
+            background-color: #f5f5e9;
+            font-family: Arial;
+            text-align: center;
+            margin: 0;
+animation: fadeIn 1.5s ease-in;
+opacity: 1;
+        }
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+        h1 {
+            background-color: darkgreen;
+            color: white;
+            padding: 30px;
+        }
+
+        h2 {
+            color: darkgreen;
+        }
+
+        p {
+            font-size: 18px;
+        }
+
+nav {
+    background-color: darkgreen;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 17px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: orange;
+}
+button {
+    background-color: darkgreen;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+div {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+.destination-container > div {
+box-sizing: border-box;
+    flex: 1;
+    min-width: 200px;
+    max-width: 280px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+cursor: pointer;
+border-radius: 12px;
+padding: 15px;
+}
+
+.destination-container h3 {
+    color: darkgreen;
+    font-size: 22px;
+}
+.destination-container > div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.destination-container img {
+width: 100%;
+max-width: 100%;
+height: 220px;
+object-fit: cover;
+box-sizing: border-box;
+display: block;
+    border-radius: 10px;
+}
+div:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+footer {
+    background-color: darkgreen;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
+.destination-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+form {
+    background-color: white;
+    padding: 25px;
+    margin: 30px auto;
+    max-width: 400px;
+    border-radius: 10px;
+box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+textarea {
+    width: 90%;
+    height: 100px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: Arial;
+    font-size: 16px;
+    box-sizing: border-box;
+    resize: vertical;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+textarea:focus {
+    border-color: darkgreen;
+    box-shadow: 0 0 5px rgba(0,100,0,0.3);
+}
+input, select {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: darkgreen;
+    box-shadow: 0 0 5px rgba(0,100,0,0.3);
+}
+
+button {
+    background-color: darkgreen;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover {
+    background-color: orange;
+    color: white;
+    transition: 0.3s;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+@media (max-width: 600px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .destination-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+        font-size: 15px;
+    }
+
+    .hero {
+        padding: 50px 15px;
+        margin: 10px;
+    }
+
+    .hero h2 {
+        font-size: 26px;
+    }
+
+    .about-text {
+        margin: 15px;
+    }
+
+    form {
+        width: 90%;
+        box-sizing: border-box;
+    }
+}
+a {
+    color: darkgreen;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: orange;
+}
+
+.hero {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1516026672322-bc52d61a55d5');
+background-size: cover;
+background-position: center;
+    color: white;
+    padding: 80px 20px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.hero h2 {
+    color: white;
+    font-size: 35px;
+}
+
+.hero p {
+    font-size: 20px;
+}
+
+.hero a {
+    background-color: orange;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.about-text {
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+.contact-info {
+    max-width: 400px;
+    margin: 15px auto;
+    padding: 15px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    font-size: 17px;
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: darkgreen;
+    color: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+.back-to-top:hover {
+    background-color: orange;
+    color: white;
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+#destination-details {
+    background-color: white;
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    line-height: 1.8;
+}
+
+.reasons {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.reasons p {
+    font-size: 17px;
+    color: darkgreen;
+    padding: 8px;
+}
+
+#about {
+    margin-top: 40px;
+}
+
+.contact-info a {
+    color: darkgreen;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-info a:hover {
+    color: orange;
+    text-decoration: underline;
+}
+.booking-intro {
+    color: darkgreen;
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+    </style>
+</head>
+
+<body id="home">
+<nav>
+    <a href="#home">Home</a>
+   <a href="#destinations">Destinations</a>
+   <a href="#about">About Us</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Discover the Beauty of Kenya</h2>
+    <p>Explore amazing destinations, wildlife and culture.</p>
+    <a href="#destinations">Explore Destinations</a>
+</section>
+
+    <h1>EXPLORE KENYA TOURS</h1>
+
+    <p>Welcome to our tourism website!</p>
+
+    <p>Discover beautiful destinations across Kenya.</p>
+
+    <h2>Explore Kenya with us</h2>
+<h2 id="destinations">Our Destinations</h2>
+
+<div class="destination-container">
+<div onclick="showDestination('Maasai Mara')">
+    <h3>Maasai Mara</h3>
+<img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5"
+width="300">
+    <p>Experience amazing wildlife and the Great Migration.</p>
+</div>
+<div onclick="showDestination('Lake Nakuru')">
+    <h3>Lake Nakuru</h3>
+    <img src="https://images.unsplash.com/photo-1511497584788-876760111969" width="300">
+    <p>Discover beautiful landscapes and amazing birdlife.</p>
+</div>
+<div onclick="showDestination('Mombasa')">
+    <h3>Mombasa</h3>
+    <img src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57" width="300">
+    <p>Enjoy beautiful beaches and coastal adventures.</p>
+</div>
+</div>
+
+<div id="destination-details">
+    <h2>Explore Kenya's Destinations</h2>
+    <p>Click on a destination above to learn more about it.</p>
+</div>
+<h2>Kenya Travel Gallery</h2>
+
+<div class="gallery">
+    <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5">
+    <img src="https://images.unsplash.com/photo-1511497584788-876760111969">
+    <img src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57">
+</div>
+<h2 id="about">About Us</h2>
+    
+<p class="about-text">
+Explore Kenya Tours is dedicated to helping visitors
+    discover the beauty, culture and wildlife of Kenya.
+    We create memorable travel experiences for everyone.
+</p>
+<h2>Why Choose Us?</h2>
+
+<div class="reasons">
+    <p>✓ Affordable tour packages</p>
+    <p>✓ Friendly and experienced guides</p>
+    <p>✓ Unforgettable travel experiences</p>
+</div>
+
+<h2 id="contact">Contact Us</h2>
+
+
+<p class="contact-info">Email: <a href="mailto:explorekenyatours@gmail.com">explorekenyatours@gmail.com</a></p>
+
+<p class="contact-info">Phone: Contact us through email.</p>
+<button>View Destinations</button>
+
+<h2>Follow Us</h2>
+
+<p>Connect with Explore Kenya Tours on social media.</p>
+
+<a href="https://www.facebook.com/">Facebook</a> |
+<a href="https://www.instagram.com/">Instagram</a> |
+<a href="https://www.tiktok.com/">TikTok</a>
+
+<p class="booking-intro">Tell us where you'd love to explore, and let's plan your trip!</p>
+
+<form onsubmit="event.preventDefault(); bookTour();">
+<p>name:</p>
+<input type="text" placeholder="Enter your name" required>
+ <p>Email Address:</p>
+<input type="email" placeholder="Enter your email" required>
+
+    <p>Choose Destination:</p>
+    <select>
+        <option>Maasai Mara</option>
+        <option>Lake Nakuru</option>
+        <option>Mombasa</option>
+    </select>
+<p>Number of Travellers:</p>
+<input type="number" min="1" placeholder="Enter number of travellers" required>
+    <p>Travel Date:</p>
+    <input type="date">
+
+<p>Additional Information:</p>
+<textarea placeholder="Tell us about your travel plans"></textarea>
+    <br><br>
+<button type="submit">Book Now</button>
+</form>
+
+<p class="demo-note">
+    Demo website: Booking requests are not yet submitted.
+</p>
+
+<a href="#home" class="back-to-top">↑</a>
+<footer>
+<p>© <span id="year"></span> Explore Kenya Tours. All Rights Reserved.</p>   
+ <p>Discover Kenya, Experience Adventure!</p>
+</footer>
+
+<script>
+    function bookTour() {
+        alert("Thank you for choosing Explore Kenya Tours!");
+    }
+
+window.onscroll = function() {
+    const topButton = document.querySelector(".back-to-top");
+
+    if (document.documentElement.scrollTop > 200) {
+        topButton.style.display = "flex";
+    } else {
+        topButton.style.display = "none";
+    }
+};
+document.getElementById("year").textContent = new Date().getFullYear();
+
+function showDestination(destination) {
+    const details = document.getElementById("destination-details");
+
+    if (destination === "Maasai Mara") {
+        details.innerHTML = `
+            <h2>Maasai Mara</h2>
+            <p>Experience the Great Migration, amazing wildlife and unforgettable safari adventures in Kenya's famous Maasai Mara.</p>
+        `;details.scrollIntoView({ behavior: "smooth" });
+    }
+    else if (destination === "Lake Nakuru") {
+        details.innerHTML = `
+            <h2>Lake Nakuru</h2>
+            <p>Discover beautiful landscapes, flamingos and diverse wildlife at Lake Nakuru National Park.</p>
+        `;
+    }
+    else if (destination === "Mombasa") {
+        details.innerHTML = `
+            <h2>Mombasa</h2>
+            <p>Enjoy beautiful beaches, Swahili culture, delicious coastal food and exciting ocean adventures in Mombasa.</p>
+        `;
+    }
+
+    details.innerHTML += `
+        <button onclick="showAllDestinations()">Show All Destinations</button>
+    `;
+}
+
+function showAllDestinations() {
+    document.getElementById("destination-details").innerHTML = `
+        <h2>Explore Kenya's Destinations</h2>
+        <p>Click on a destination above to learn more about it.</p>
+    `;
+}
+
+</script>
+</body>
+</html>
